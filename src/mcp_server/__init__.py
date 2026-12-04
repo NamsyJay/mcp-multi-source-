@@ -1,0 +1,1 @@
+"""Multi-source MCP server (GitHub + Notion + HubSpot)."""
